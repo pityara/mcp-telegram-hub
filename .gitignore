@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+*.log
+mcp-hub.db
+sessions/
+.DS_Store
